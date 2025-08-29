@@ -1,0 +1,24 @@
+{
+  "name": "citizen-legal-assist",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Citizen Legal Assist – React + Vite + TypeScript app",
+  "author": "",
+  "license": "ISC",
+  "scripts": {
+    "dev": "vite",          
+    "build": "vite build",  
+    "preview": "vite preview", 
+    "typecheck": "tsc --noEmit" 
+  },
+  "dependencies": {
+    "@google/genai": "^1.16.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.2",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.3"
+  }
+}
